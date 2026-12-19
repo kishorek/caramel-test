@@ -1,0 +1,38 @@
+{
+  "title": "It actually works",
+  "gap": 0.35,
+  "seed": 697,
+  "lines": [
+    {
+      "speaker": "lea",
+      "voice": "female",
+      "tone": "excited",
+      "text": "Wait, hold on... you actually got it running on the laptop?"
+    },
+    {
+      "speaker": "sam",
+      "voice": "male",
+      "tone": "happy",
+      "text": "I did. <p:500> No server, no key. It's just... talking."
+    },
+    {
+      "speaker": "lea",
+      "voice": "female",
+      "tone": "thinking",
+      "text": "Um... say the next line like you're not quite sure."
+    },
+    {
+      "speaker": "sam",
+      "voice": "male",
+      "tone": "serious",
+      "text": "I, um... I think the demo is ready."
+    },
+    {
+      "speaker": "lea",
+      "voice": "female",
+      "tone": "excited",
+      "gap": -0.25,
+      "text": "That's perfect. Play it back for me."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Cloned by scripts/setup.sh, including the model weights.
+vendor/
+
+# Rendered audio
+output/
+
+*.safetensors
